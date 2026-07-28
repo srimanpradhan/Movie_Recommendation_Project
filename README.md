@@ -2,11 +2,11 @@
 
 A content-based movie recommendation system that recommends similar movies based on movie metadata using **vector mathematics and cosine similarity**.
 
-This project uses **Pandas, NumPy concepts, Scikit-learn, Plotly, and Streamlit** to build an interactive recommendation engine without using complex machine learning models.
+This project uses **Python, Pandas, NumPy concepts, Scikit-learn, Plotly, and Streamlit** to build an interactive recommendation engine without using complex predictive machine learning models.
 
 ---
 
-## 📌 Project Overview
+# 📌 Project Overview
 
 The system allows users to select a movie and recommends the **Top 5 similar movies** based on:
 
@@ -20,22 +20,22 @@ The similarity between movies is calculated using **Cosine Similarity** after co
 
 ---
 
-## 🚀 Features
+# 🚀 Features
 
 - Load and process TMDB 5000 movie dataset
 - Merge movie metadata and credits dataset
 - Extract genres, keywords, cast, and director
-- Create a combined `tags` column
-- Convert text data into vectors
-- Calculate movie similarity using cosine similarity
-- Recommend top 5 similar movies
+- Create combined `tags` column
+- Convert text data into numerical vectors
+- Calculate similarity using cosine similarity
+- Recommend Top 5 similar movies
 - Display similarity percentage
 - Interactive Streamlit web application
 - Plot similarity results using Plotly charts
 
 ---
 
-## 🛠️ Technologies Used
+# 🛠️ Technologies Used
 
 | Technology | Purpose |
 |---|---|
@@ -48,29 +48,31 @@ The similarity between movies is calculated using **Cosine Similarity** after co
 
 ---
 
-## 📂 Project Structure
+# 📂 Project Structure
 
 ```
 Movie_Recommendation_Project
 │
 ├── app.py
+├── recommender.py
 ├── README.md
 ├── requirements.txt
 │
-└── dataset
-    ├── tmdb_5000_movies.csv
-    └── tmdb_5000_credits.csv
+├── dataset
+│   ├── tmdb_5000_movies.csv
+│   └── tmdb_5000_credits.csv
+│
+└── screenshots
+    └── app_preview.png
 ```
 
 ---
 
-## 📊 Dataset
+# 📊 Dataset
 
-Dataset Used:
+## TMDB 5000 Movie Dataset
 
-**TMDB 5000 Movie Dataset**
-
-Contains:
+Dataset contains:
 
 - Movie details
 - Genres
@@ -113,7 +115,11 @@ Director
 
 ## 3. Creating Tags
 
-All important movie information is combined into one column called `tags`.
+All important movie information is combined into one column called:
+
+```
+tags
+```
 
 Example:
 
@@ -162,9 +168,9 @@ Higher similarity means movies are more related.
 
 ---
 
-## 6. Recommendation
+## 6. Recommendation System
 
-The system sorts similarity scores and returns the top 5 similar movies.
+The system sorts similarity scores and returns the Top 5 similar movies.
 
 Example:
 
@@ -178,29 +184,21 @@ Output:
 
 ```
 Spider-Man 2              48.51%
+
 Spider-Man                44.81%
+
 The Amazing Spider-Man 2  33.00%
+
 The Amazing Spider-Man    28.91%
+
 Arachnophobia             25.05%
 ```
 
 ---
 
-# 🌐 Streamlit Application
+# 📸 Application Preview
 
-Run:
-
-```bash
-streamlit run app.py
-```
-
-Open:
-
-```
-http://localhost:8501
-```
-
-Features:
+Streamlit application provides:
 
 - Movie search dropdown
 - Recommendation button
@@ -208,9 +206,33 @@ Features:
 - Similarity percentage
 - Plotly visualization
 
+(Add application screenshot here)
+
+---
+
+# 🌐 Streamlit Application
+
+Run the application:
+
+```bash
+streamlit run app.py
+```
+
+Open browser:
+
+```
+http://localhost:8501
+```
+
 ---
 
 # 📦 Installation
+
+Clone repository:
+
+```bash
+git clone https://github.com/srimanpradhan/Movie_Recommendation_Project.git
+```
 
 Install dependencies:
 
@@ -258,6 +280,11 @@ B.Tech Computer Science & Engineering Student
 
 # ⭐ Project Type
 
-Content-Based Recommendation System
+**Content-Based Movie Recommendation System**
 
-Based on **Vector Mathematics and Cosine Similarity**
+Based on:
+
+- Vector Mathematics
+- Text Vectorization
+- Cosine Similarity
+- Streamlit Web Application
